@@ -731,7 +731,30 @@ html{scroll-padding-top:142px}
  </style><link rel="shortcut icon" type="image/png" sizes="512x512" href="./favicon.png">
 <link rel="icon" type="image/x-icon" sizes="any" href="./favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
-<style id="room8-single-film-sample">.legacy-new-section .sample-grid>.sample-item:only-child{flex-basis:100%}</style><style id="room8-single-recording-package">#pricing .pricing-card:only-child{flex-basis:100%!important;width:100%!important}</style></head>
+<style id="room8-single-film-sample">.legacy-new-section .sample-grid>.sample-item:only-child{flex-basis:100%}</style><style id="room8-single-recording-package">#pricing .pricing-card:only-child{flex-basis:100%!important;width:100%!important}</style><style id="room8-balanced-reviews-guide">
+ #reviews .review-card.review-balanced{display:grid!important;grid-template-rows:repeat(2,minmax(0,1fr));justify-content:normal!important;align-content:stretch;height:auto!important}
+ #reviews .review-balanced>.review-photo{position:relative;min-height:0;padding:0!important;overflow:hidden;aspect-ratio:auto!important}
+ #reviews .review-balanced>.review-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+ #reviews .review-balanced>.review-copy{padding:20px!important;min-width:0;min-height:0;display:flex;flex-direction:column;justify-content:space-between;margin:0!important;border:0!important}
+ #reviews .review-copy .review-quote{font-size:14px!important;line-height:1.85!important;letter-spacing:-.025em;color:#526276;margin:0;word-break:keep-all}
+ #reviews .review-signature{margin-top:18px;padding-top:13px;border-top:1px solid #e6edf4}
+ #reviews .review-signature h4{font-size:14px!important;font-weight:700;line-height:1.6;margin:0;color:#233c50}
+ #reviews .review-signature p{font-size:12px!important;line-height:1.6!important;margin:3px 0 0;color:#0284c7}
+ #faq.booking-guide{background:#fff}
+ #faq .guide-eyebrow{font-size:12px;line-height:1.7;font-weight:700;color:#647b8c;margin:0 0 12px;letter-spacing:.02em}
+ #faq.booking-guide h2{margin:0 0 12px}
+ #faq .guide-intro{font-size:14px;line-height:1.8;color:#718096;margin:0 0 24px}
+ #faq .guide-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:16px}
+ #faq .guide-topics button{min-height:46px;border-radius:12px;border:1px solid #e0eaf2;background:#f8fafc;color:#65798c;font-size:14px;font-weight:650;line-height:1.6;padding:10px 8px;transition:background .15s,color .15s}
+ #faq .guide-topics button[aria-pressed=true]{background:#233c50;color:white;border-color:#233c50}
+ #faq .guide-panel{border:1px solid #e1ebf3;border-radius:18px;background:#f6faff;padding:24px 22px}
+ #faq .guide-panel[hidden]{display:none}
+ #faq .guide-panel h3{font-size:19px;font-weight:750;line-height:1.55;letter-spacing:-.04em;color:#233c50;margin:0 0 16px;word-break:keep-all}
+ #faq .guide-panel>p{font-size:14px;line-height:1.95;color:#64778a;margin:0;word-break:keep-all}
+ #faq .guide-note{font-size:12px;line-height:1.85;color:#467a99;border-left:2px solid #add7ec;padding-left:12px;margin-top:22px;word-break:keep-all}
+ #faq .guide-contact{display:flex;align-items:center;justify-content:center;margin-top:16px;min-height:46px;padding:11px 14px;border-radius:12px;background:#edf7ff;color:#0284c7;font-size:13px;font-weight:700;line-height:1.6}
+ @container(max-width:360px){#reviews .review-balanced>.review-copy{padding:17px!important}#faq .guide-panel{padding:21px 18px}#faq .guide-panel h3{font-size:18px}#faq .guide-topics button{font-size:13px}}
+ </style></head>
 <body class="selection:bg-sky-100 selection:text-sky-600 antialiased text-slate-900 bg-white">
   <div id="app" class="relative min-h-screen flex flex-col justify-between">
 
@@ -810,25 +833,7 @@ html{scroll-padding-top:142px}
           </p>
 
           <!-- 💎 CTA 버튼 2종 -->
-          <div class="hero-cta flex flex-col sm:flex-row items-center justify-center gap-3.5 max-w-md mx-auto mb-14">
-            
-            <!-- 버튼 1: 아이스 사이언 & 딥 오션 입체 그라데이션 -->
-            <a 
-              href="#services" 
-              class="w-full sm:w-auto px-8 py-4 rounded-full bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-sm transition-all duration-300 shadow-lg shadow-slate-900/15 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 active:scale-95 flex items-center justify-center gap-2">
-              <span>대표 상품 보기</span>
-            </a>
-
-            <!-- 버튼 2: 웜 골드 & 카카오 옐로우 그라데이션 -->
-            <a 
-              :href="kakaoFriendUrl" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-[#FFE812] via-[#FFDE00] to-[#F5BE00] hover:from-[#FFF14D] hover:via-[#FFE833] hover:to-[#FFCD1A] text-[#191919] font-extrabold text-sm transition-all duration-300 shadow-[0_10px_25px_-5px_rgba(245,190,0,0.35)] hover:shadow-[0_14px_30px_-3px_rgba(245,190,0,0.5)] hover:-translate-y-0.5 active:translate-y-0 active:scale-95 flex items-center justify-center gap-2 border border-amber-300/40">
-              <i data-lucide="message-circle" class="w-4 h-4 fill-[#191919]"></i>
-              <span>카카오톡 상담</span>
-            </a>
-          </div>
+          
 
           <!-- 하단 지표 박스: 화이트 카드 & 소프트 섀도우 -->
           
@@ -843,6 +848,7 @@ html{scroll-padding-top:142px}
             <a href="#services-wedding" class="service-category-link" :class="{ 'is-active': activeServiceCategory === 'wedding' }" :aria-current="activeServiceCategory === 'wedding' ? 'location' : null" @click="activeServiceCategory = 'wedding'">웨딩</a>
             <a href="#services-music" class="service-category-link" :class="{ 'is-active': activeServiceCategory === 'music' }" :aria-current="activeServiceCategory === 'music' ? 'location' : null" @click="activeServiceCategory = 'music'">뮤직</a>
           </nav>
+          
 
           <section v-for="group in serviceGroups" :key="group.id" :id="'services-' + group.id" :aria-labelledby="'heading-' + group.id" class="service-group mt-16 sm:mt-24 py-6 sm:py-10" :class="group.id === 'wedding' ? 'service-wedding' : 'service-music'">
             <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
@@ -1189,34 +1195,16 @@ html{scroll-padding-top:142px}
         </div>
 
         <div class="reviews-track flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 overflow-x-auto sm:overflow-visible snap-x snap-mandatory -mx-5 px-5 sm:mx-0 sm:px-0 pb-4 sm:pb-0 no-scrollbar">
-          <div 
-            v-for="(review, index) in reviews" 
-            :key="index"
-            class="review-card w-[82vw] max-w-[320px] sm:w-auto sm:max-w-none flex-shrink-0 snap-center bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-            
-            <div>
-              <div class="w-full aspect-square bg-slate-100 overflow-hidden relative">
-                <img :src="review.image" :alt="review.name" :style="{ objectPosition: review.imagePosition || 'center' }" loading="lazy" decoding="async" class="w-full h-full object-cover">
-              </div>
-
-              <div class="p-6 pb-2">
-                <p class="text-[13px] sm:text-sm text-slate-600 leading-relaxed font-normal break-keep">
-                  {{ review.content }}
-                </p>
-              </div>
-            </div>
-
-            <div class="px-6 pb-6 pt-4 border-t border-slate-100/70 mt-2">
-              <h4 class="font-bold text-slate-900 text-sm tracking-tight">{{ review.name }}</h4>
-              <p class="text-xs text-sky-600 font-medium mt-0.5">{{ review.tag }}</p>
-            </div>
-          </div>
+          <div v-for="(review, index) in reviews" :key="index" class="review-card review-balanced w-[82vw] flex-shrink-0 snap-center bg-white rounded-3xl border border-slate-200/90 overflow-hidden">
+ <div class="review-photo"><img :src="review.image" :alt="review.tag + ' 고객 후기 사진'" :style="{ objectPosition: review.imagePosition || 'center' }" loading="lazy" decoding="async"></div>
+ <div class="review-copy"><p class="review-quote">{{ review.content }}</p><div class="review-signature"><h4>{{ review.name }}</h4><p>{{ review.tag }}</p></div></div>
+ </div>
         </div>
       </section>
 
 <section class="legacy-new-section process" id="process" aria-labelledby="process-heading"><p class="eyebrow">진행 안내</p><h2 id="process-heading">이용은 이렇게 진행돼요.</h2><div class="process-list"><article><span>상담</span><div><h3>원하는 이야기를 들려주세요.</h3><p>상품과 희망 일정, 참고하고 싶은 노래나 영상의 분위기를 함께 이야기합니다.</p></div></article><article><span>준비</span><div><h3>필요한 자료를 안내해드려요.</h3><p>녹음할 곡과 반주, 영상에 담을 사진 등 선택한 상품에 맞춰 준비합니다.</p></div></article><article><span>제작</span><div><h3>한 소절, 한 장면씩 함께해요.</h3><p>보컬 디렉팅과 녹음, 음악에 맞춘 영상 편집으로 이야기를 완성합니다.</p></div></article><article><span>전달</span><div><h3>오래 간직할 결과물을 드려요.</h3><p>상품에 맞는 음원·영상 파일을 전달합니다. 일정과 세부 규격은 상담 시 안내합니다.</p></div></article></div></section>
 
-<section class="legacy-new-section faq" id="faq" aria-labelledby="faq-heading"><p class="eyebrow">FAQ</p><h2 id="faq-heading">자주 묻는 질문</h2><details><summary>녹음이 처음이어도 괜찮을까요?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>처음 방문하는 분도 디렉터의 안내를 받으며 녹음할 수 있습니다. 한 곡을 처음부터 끝까지 완벽하게 부르지 않아도, 좋은 부분을 모아 편집할 수 있어요.</p></details><details><summary>축가 녹음과 패키지는 어떻게 다른가요?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>축가 녹음은 1시간 50,000원입니다. 녹음 1시간과 보컬 튠·기본 믹싱·마스터링을 포함한 패키지는 90,000원입니다. 원하시는 후반작업 범위에 맞춰 상담해드립니다.</p></details><details><summary>식전영상은 어떤 사진을 준비하면 되나요?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>원하는 영상 스타일을 선택해주시면 필요한 사진 종류와 전달 방법을 안내합니다. AI 타임랩스는 어린 시절부터 현재까지의 사진으로 두 사람의 시간을 연결합니다.</p></details><details><summary>제작 기간과 예약 가능 일정은 어디서 확인하나요?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>희망하는 녹음일 또는 예식일을 카카오톡으로 알려주세요. 상품과 제작 범위에 따라 가능한 일정과 자료 전달 기한을 안내해드립니다.</p></details><details><summary>강남과 홍대 중 어디로 방문하면 되나요?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>상담 시 희망 지역을 알려주세요. 예약 확정 후 방문할 스튜디오의 상세 주소와 주차 정보를 안내해드립니다.</p></details></section>
+<section class="legacy-new-section booking-guide" id="faq" aria-labelledby="booking-guide-heading"><p class="guide-eyebrow">룸에잇 이용 가이드</p><h2 id="booking-guide-heading">예약 전에, 이것만 확인하세요.</h2><p class="guide-intro">준비하면서 궁금한 내용을 골라보세요.</p><div class="guide-topics" role="group" aria-label="이용 안내 주제"><button type="button" id="guide-button-prepare" data-guide="prepare" aria-controls="guide-panel-prepare" aria-pressed="true">녹음 준비</button><button type="button" id="guide-button-cost" data-guide="cost" aria-controls="guide-panel-cost" aria-pressed="false">비용·구성</button><button type="button" id="guide-button-photos" data-guide="photos" aria-controls="guide-panel-photos" aria-pressed="false">영상 자료</button><button type="button" id="guide-button-visit" data-guide="visit" aria-controls="guide-panel-visit" aria-pressed="false">일정·방문</button></div><div class="guide-panels"><article class="guide-panel" id="guide-panel-prepare" aria-labelledby="guide-button-prepare" ><h3>부를 곡을 정하는 것부터 시작해요.</h3><p>녹음하고 싶은 곡과 원하는 분위기를 알려주세요. 사용할 반주나 키 조절이 필요한지는 상담하면서 확인하면 됩니다. 녹음실 경험이 없어도 디렉터와 한 소절씩 맞춰갈 수 있으니, 완벽하게 연습한 뒤에만 오실 필요는 없어요.</p><div class="guide-note">상담할 때 곡명과 희망 날짜를 함께 알려주세요.</div></article><article class="guide-panel" id="guide-panel-cost" aria-labelledby="guide-button-cost" hidden><h3>필요한 작업 범위를 먼저 살펴보세요.</h3><p>축가·노래 녹음은 1시간 50,000원입니다. 녹음 1시간에 보컬 튠·기본 믹싱·마스터링을 더한 축가 녹음 패키지는 90,000원입니다. 어떤 결과물을 원하는지 이야기해주시면 작업 범위를 함께 확인합니다.</p><div class="guide-note">상품별 상세 내용과 가격은 위의 상품·패키지 영역에서 확인할 수 있어요.</div></article><article class="guide-panel" id="guide-panel-photos" aria-labelledby="guide-button-photos" hidden><h3>두 사람의 시간이 담긴 사진이면 좋아요.</h3><p>AI 타임랩스 식전영상에는 어린 시절부터 지금까지의 사진을 사용합니다. 시기별로 담고 싶은 장면을 먼저 골라보세요. 사용할 사진과 제작 범위, 자료를 보내는 방법은 상담하면서 안내해드립니다.</p><div class="guide-note">예식일과 참고하고 싶은 영상 분위기도 함께 알려주세요.</div></article><article class="guide-panel" id="guide-panel-visit" aria-labelledby="guide-button-visit" hidden><h3>희망 날짜와 방문 지역을 알려주세요.</h3><p>녹음할 날짜나 예식일, 강남·홍대 중 원하는 지역을 카카오톡으로 남겨주세요. 제작 범위에 맞춰 가능한 일정과 자료 전달 시점을 안내합니다. 방문할 스튜디오의 상세 주소와 주차 정보는 예약 확정 후 안내해드립니다.</p><div class="guide-note">상담 시간은 매일 10:00–22:00이며, 스튜디오는 사전 예약제로 운영합니다.</div></article></div><a class="guide-contact" href="#contact">내 상황에 맞게 상담받기</a></section>
 
 <section id="contact" class="py-16 px-5 max-w-5xl mx-auto border-t border-slate-100">
         <div class="contact-grid grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -1839,5 +1827,5 @@ html{scroll-padding-top:142px}
  document.querySelectorAll('[data-sample-scroll]').forEach(button=>button.addEventListener('click',()=>move(Number(button.dataset.sampleScroll))));
  track.addEventListener('keydown',event=>{if(event.target!==track||!['ArrowLeft','ArrowRight'].includes(event.key))return;event.preventDefault();move(event.key==='ArrowRight'?1:-1);});
  document.querySelectorAll('.legacy-new-section [data-filter]').forEach(button=>button.addEventListener('click',()=>{track.scrollLeft=0;}));
- })();</script><script id="room8-sample-group-visibility">(()=>{const sync=()=>{const full=document.querySelector('.legacy-new-section .sample-grid');const shorts=document.querySelector('.sample-shorts-group');const controls=document.querySelector('.sample-scroll-controls');full.hidden=!full.querySelector('.sample-item:not([hidden])');shorts.hidden=!shorts.querySelector('.sample-item:not([hidden])');controls.hidden=full.hidden||full.querySelectorAll('.sample-item:not([hidden])').length<2;};document.querySelectorAll('.legacy-new-section [data-filter]').forEach(button=>button.addEventListener('click',sync));sync();})();</script></body>
+ })();</script><script id="room8-sample-group-visibility">(()=>{const sync=()=>{const full=document.querySelector('.legacy-new-section .sample-grid');const shorts=document.querySelector('.sample-shorts-group');const controls=document.querySelector('.sample-scroll-controls');full.hidden=!full.querySelector('.sample-item:not([hidden])');shorts.hidden=!shorts.querySelector('.sample-item:not([hidden])');controls.hidden=full.hidden||full.querySelectorAll('.sample-item:not([hidden])').length<2;};document.querySelectorAll('.legacy-new-section [data-filter]').forEach(button=>button.addEventListener('click',sync));sync();})();</script><script id="room8-booking-guide">(()=>{const buttons=Array.from(document.querySelectorAll('[data-guide]'));buttons.forEach(button=>button.addEventListener('click',()=>{buttons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));document.querySelectorAll('.guide-panel').forEach(panel=>{panel.hidden=panel.id!==button.getAttribute('aria-controls');});}));})();</script></body>
 </html>
